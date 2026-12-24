@@ -1,0 +1,54 @@
+
+#camp,.plDialog{color:#382737;line-height:1.6;overflow-wrap:anywhere}
+#camp h1,.gazette h2,.destinations b,#camp h2{font-family:Georgia,serif;font-weight:500}
+#camp h1{font-size:clamp(30px,4vw,48px);letter-spacing:-.035em;margin:20px 0}
+#camp small,.gazette small{color:#886446;letter-spacing:.1em}
+#camp button,#camp select,#camp input,.plDialog button{margin:4px;padding:9px 13px;border-radius:12px}
+#camp select,#camp input,#camp textarea,.plDialog input{max-width:100%;background:#fffaf1;border:1px solid #ded3bf;padding:12px;color:#362338}
+#camp textarea,.plDialog input,#topicPick{width:100%;margin:12px 0}
+#camp summary{cursor:pointer;font-weight:600}
+#camp .paper,.gazette,.companion{padding:24px;margin:15px 0;border:1px solid #e2d6c2;background:#fffdf6;border-radius:20px}
+.companion{display:flex;align-items:center;gap:22px;background:linear-gradient(115deg,#f4e0b7,#fff9e9)}
+#camp .panda{position:static;width:160px;display:inline-block;background:none;border:none;animation:bobPl 5s ease-in-out infinite}
+#camp .panda svg{width:100%}
+@keyframes bobPl{50%{transform:translateY(-5px) rotate(-2deg)}}
+.destinations{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:12px}
+#camp .destinations button,.wrapStats article{display:grid;text-align:left;padding:19px;gap:6px;background:#fffcf5;color:#482541;border:1px solid #e8dcc9;transition:.2s}
+#camp .destinations button:hover{transform:translateY(-2px);border-color:#b88e53;background:#fff7e5}
+.destinations b{font-size:21px}
+.destinations span{font-size:13px;color:#775f66}
+#camp .entry,.plDialog .entry{display:block;text-align:left;width:98%;white-space:pre-wrap}
+.numgrid{display:grid;grid-template-columns:repeat(10,1fr);margin:17px 0}
+#camp .numgrid button{padding:7px 0}
+.filled{background:#dcead7}
+.plDialog{width:min(540px,85vw);padding:26px;border:1px solid #dbc7ac;border-radius:22px;background:#fff9ed;box-shadow:0 20px 70px #29152d44}
+.plDialog::backdrop{background:#27152866;backdrop-filter:blur(5px)}
+#hits{max-height:53vh;overflow:auto}
+.inkBar{position:sticky;top:4px;z-index:3;display:flex;align-items:center;gap:10px;background:#fffbef;border:1px solid #e9ddc7;border-radius:14px;padding:10px;flex-wrap:wrap;margin:12px 0}
+.inkBar button{min-width:25px;height:25px;border-radius:15px;box-shadow:inset 0 0 0 1px #33202220}
+#defList [data-ink],#defList [data-ink] *{-webkit-user-select:text!important;user-select:text!important;cursor:text}
+#defList mark{color:inherit}
+.gazette{text-align:center;border-block:5px double #49313e;border-radius:0;font:18px/1.65 Georgia}
+.gazette hr{border:0;border-bottom:1px solid #aa9281;margin:25px}
+.wrapStats article{animation:plIn .65s both;border-radius:20px}
+@keyframes plIn{from{opacity:0;transform:translateY(12px)}}
+.branches{border-left:3px solid #ba9461;padding-left:32px;margin:24px}
+.branches details{position:relative;background:#fff8ea;padding:18px;margin:15px 0;border-radius:12px}
+.branches details:before{content:'';position:absolute;width:32px;height:2px;left:-34px;top:30px;background:#ba9461}
+#sheet{width:100%;touch-action:none;border-radius:16px;cursor:crosshair;background:radial-gradient(#d7c8b4 1px,transparent 1px) 0 0/19px 19px,#fffdf7}
+#camp .printButtons{display:none}
+.den{background:radial-gradient(ellipse at 18% 58%,#936440,#382238 48%,#1b1426);color:#ffedc6;border-radius:22px;text-align:center;padding:28px;overflow:auto}
+.den.wide{position:fixed;inset:0;z-index:1000;border-radius:0;align-content:center}
+#camp .den button:not(.panda){background:#ffe9bb;color:#3c233b}
+#camp .den h2{color:#ffe9bb}
+.den input{width:84px}
+.den .window{position:relative;margin:auto;width:min(85%,540px);height:30vh;background:linear-gradient(#11162e,#665483);border:10px solid #201523;overflow:hidden;border-radius:90px 90px 0 0}
+.den[data-sky=Day] .window{background:linear-gradient(#7faad1,#fff7cf)}
+.den[data-sky=Sunset] .window{background:linear-gradient(#995f88,#ffb25b)}
+.den .window b{position:absolute;right:20%;top:12%;font:62px Georgia;color:#ffe499}
+.den .window i{position:absolute;inset:-110%;background:repeating-linear-gradient(105deg,transparent 0 23px,#fff3 24px,transparent 25px 48px);mask-image:repeating-linear-gradient(0deg,black 0 16px,transparent 19px 43px);animation:dripPl 2s linear infinite}
+@keyframes dripPl{to{transform:translate(-96px,344px)}}
+.deskScene{font-size:48px;line-height:0;margin-top:-50px;border-bottom:18px solid #98613f;position:relative}
+.deskScene button{vertical-align:bottom}
+@media(prefers-reduced-motion:reduce){#camp *{animation:none!important}}
+

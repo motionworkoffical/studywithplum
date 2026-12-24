@@ -1,0 +1,48 @@
+body{--wine:#591e2c;--green:var(--wine);--gold:#ad8141;--line:#ddceb2;color:#382c29;background:#f6efdf}
+aside{background:linear-gradient(165deg,#f1e4c8,#e9d8b8);color:#4c3030;border-right:1px solid #cfb78f}
+aside .brand{font:44px Baskerville,Georgia;color:var(--wine);letter-spacing:-2px;gap:8px}
+aside .brand svg{color:#a3752e}
+aside small,#device,#account em,.muted,summary{color:#74624e}
+aside button:hover,aside .active{background:#dbc49b77;color:var(--wine)}
+#account{border-color:#c8ac80}#account span{color:var(--wine)}#device{border-color:#cfb68f}
+#account b,.primary,aside .primary,#studio .bar .primary,.figures>div:first-child,.scale button[aria-pressed=true],.cover,.flip,.flip:hover{background:var(--wine);color:#fff4dc}
+.primary:hover,aside .primary:hover{background:#763545;color:#fff4dc}
+#timer{background:#572331;border-color:#bb904a;box-shadow:inset 0 0 0 3px #572331,inset 0 0 0 4px #e1bd7552}
+#today,.timekeys button{color:#f1dfbd}.timekeys button:first-child,.timekeys button:hover{background:#f3dfb9;color:#491e28}
+.banner{background:#f5e6c8}.banner p{color:#685244}
+.banner h1,h1,h2,h3,.tabs .selected{color:var(--wine)}
+.flip h2,.figures>div:first-child h2{color:inherit}
+.tabs .selected{border-color:var(--wine)}.tabs button:not(.selected){color:#665649}
+.paper,.tiles button,.shelf,.find,#studio,.insight .row select{background:#fffbef;border-color:#ddccad}
+.figures>div,.notice,.target,.scale button,.rating button,.flip.answer,#studio button.on{background:#f0e4cc;color:#542633}
+#studio .bar button.on{background:#eddbb7;color:#552532}
+#studio .bar .dot{box-shadow:0 0 0 1px #a9814122}
+.cover:nth-child(1){color:#ffe9b5}
+#body article.paper{position:relative;background:linear-gradient(90deg,#ead9b9 0,#fff9e9 4%,#fffbef 65%,#fdf5e3);border:1px solid #cab487;border-radius:4px 10px 10px 4px;box-shadow:0 3px #f9efd6,0 4px #cbbb9a,0 7px #fff9ed,0 8px #d8c9ab,0 15px 26px #62451e12;padding:36px clamp(35px,5vw,78px) 40px;margin:26px auto 42px;max-width:890px}
+#body article:before{content:"";position:absolute;inset:12px;border:3px double #c5a26699;pointer-events:none}
+.crest{display:flex;align-items:center;justify-content:center;gap:15px;color:#a37937;margin:0 auto 10px}
+.crest:before,.crest:after{content:"";height:1px;width:23%;background:linear-gradient(90deg,transparent,#b78c45)}
+.crest:after{transform:rotate(180deg)}.crest svg{width:42px;height:25px}
+#body article>small{display:block;text-align:center;letter-spacing:3px;color:#875f2c}
+#body article h2{text-align:center;font:normal clamp(30px,3.3vw,44px)/1.1 Baskerville,Georgia;letter-spacing:-.025em;margin:12px auto 25px;text-wrap:balance}
+#body article p,#body article li,#body article .example span{font-family:Georgia,serif;line-height:1.85;color:#392b24}
+#body article>p:first-letter{font:2.6em/.88 Baskerville,Georgia;float:left;color:var(--wine);margin:5px 5px 0 0}
+#body article li::marker{content:"❖  ";font-size:.78em;color:#a97f39}
+#body article .example{border-left:3px solid #b48a48;background:#f3e6c9;padding:17px 22px}
+#body article .example small{color:#772d3a;letter-spacing:2px;margin-bottom:6px}
+#body article .rating{border-top:1px solid #cdb385}
+#body article:after{content:"—  D&D  ☾  —";display:block;text-align:center;letter-spacing:3px;color:#987239;font:14px Baskerville;margin-top:20px}
+
+/* Separate the overview, individual ideas and worked example. */
+#body article.paper{padding-inline:clamp(32px,4.1vw,62px);max-width:840px}
+#body article h2{margin-bottom:19px}
+#body article>p:first-letter{float:none;font:inherit;color:inherit;margin:0}
+#body article>p{font-size:calc(var(--reading,16px) + 1px);line-height:1.62}
+#body article>ul{padding:0;list-style:none;counter-reset:point;margin:24px 0 0}
+#body article>ul:not(:empty)::before{content:"Key points";display:block;text-transform:uppercase;letter-spacing:1.8px;font:650 11px -apple-system;color:#85602c;margin-bottom:7px}
+#body article>ul>li{position:relative;counter-increment:point;padding:14px 0 14px 38px;margin:0;border-top:1px solid #b295603d;font-family:-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.58;color:#352e28;letter-spacing:.002em}
+#body article>ul>li::marker{content:none}
+#body article>ul>li::before{content:counter(point,decimal-leading-zero);position:absolute;left:0;top:14px;font:500 .92em/1.72 Georgia;color:#906a35;font-variant-numeric:tabular-nums}
+#body article>ul>li strong{font-weight:630;color:var(--wine)}
+#body article .example{margin-top:9px;background:#f6ecd4}
+#body article .example span{line-height:1.62}

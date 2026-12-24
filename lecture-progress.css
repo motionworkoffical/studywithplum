@@ -1,0 +1,68 @@
+#lectureProgress {
+  --lp-ink:#422742; --lp-muted:#695364; --lp-green:#34654d;
+  color:var(--lp-ink); display:grid; gap:16px; min-width:0;
+}
+#lectureProgress :is(p,span,label,h2,h3){overflow-wrap:anywhere}
+.lpWelcome {
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  padding:clamp(16px,4vw,32px); border:1px solid #edd8df; border-radius:21px;
+  background:linear-gradient(120deg,#fff3df,#f4e3f2);
+}
+.lpWelcome h1 { font:700 clamp(31px,6vw,49px)/1.1 Georgia,serif; margin:6px 0; }
+.lpWelcome p { color:var(--lp-muted); }
+.lpWelcome img { width:clamp(56px,13vw,96px); aspect-ratio:1; flex:none; border-radius:50%; }
+.lpActions { display:flex; gap:10px; align-items:end; flex-wrap:wrap; }
+.lpActions label { flex:1 1 190px; min-width:0; margin:0; }
+.lpActions select { display:block; margin-top:5px; }
+#lectureProgress :is(.primary,.border) { min-height:44px; }
+#lectureProgress .primary { background:#6e3c67; color:white; }
+#lectureProgress .primary:hover { background:#573052; }
+.lpEmpty,.lpSubject { background:#fffdf6; border:1px solid #e7dbd8; border-radius:20px; padding:clamp(13px,3vw,24px); }
+.lpSubjectTitle { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:9px; margin-bottom:14px; }
+.lpSubjectTitle h2 { margin:0 0 5px; font:700 29px Georgia,serif; }
+.lpSubjectTitle p { color:#77496a; font-size:14px; }
+.lpOverview { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:12px; }
+.lpChart,.lpPace { padding:14px; min-width:0; border-radius:15px; background:#f9f2f6; }
+.lpNumbers { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); text-align:center; gap:5px; }
+.lpNumbers strong { display:block; font-size:clamp(20px,4vw,28px); line-height:1.2; }
+.lpNumbers span,.lpAxis,.lpLegend { color:var(--lp-muted); font-size:12px; }
+.lpTrack { height:8px; border-radius:999px; background:#e5d5e2; overflow:hidden; margin:12px 0; }
+.lpTrack span { display:block; height:100%; background:#4e8469; border-radius:inherit; }
+.lpGraph { margin:0; }
+.lpGraph figcaption { font-size:13px; font-weight:600; }
+.lpGraph svg { display:block; width:100%; margin-top:5px; }
+.lpGraph path { fill:none; stroke-width:2.5; stroke-linejoin:round; stroke-linecap:round; }
+.lpGraph .lpGridLines { stroke:#c8b6ca; stroke-width:1; }
+.lpActual { stroke:#34654d; }
+.lpForecast { stroke:#795475; stroke-dasharray:4 5; }
+.lpEndpoint { fill:#34654d; }
+.lpAxis { display:flex; justify-content:space-between; }
+.lpLegend { margin:6px 0 0; }
+.lpPace { background:#f5eddc; }
+.lpPace h3,.lpChecklist h3 { margin:0 0 6px; font:700 21px Georgia,serif; }
+.lpPace p + p { margin-top:8px; }
+.lpPace p,.lpChecklist p { color:var(--lp-muted); font-size:14px; }
+.lpPace details { margin-top:10px; }
+.lpPace ol { padding:0; list-style:none; margin:8px 0 0; }
+.lpPace li { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 8px; border-top:1px solid #e1d4c3; padding:6px 0; font-size:13px; }
+.lpChecklist { margin-top:18px; }
+.lpBoxGrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(49px,1fr)); gap:7px; margin-top:10px; }
+#lectureProgress .lpBoxGrid button { display:grid; place-items:center; gap:3px; min-height:52px; padding:4px; border:1px solid #decedb; border-radius:10px; background:#f9edf4; }
+#lectureProgress .lpBoxGrid button[aria-checked=true] { border-color:#a3c4a8; background:#e2efdd; color:#254f39; }
+.lpCheck { display:grid; place-items:center; border:1.5px solid currentColor; border-radius:4px; width:17px; height:17px; line-height:1; font-weight:800; }
+#lpDialog {
+  width:min(92vw,440px); max-height:88dvh; overflow:auto; padding:18px;
+  border:1px solid #dcc6d8; border-radius:17px; background:#fff9ed; color:var(--lp-ink);
+}
+#lpDialog::backdrop { background:#2c192a9e; }
+#lpDialog header,#lpDialog footer { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+#lpDialog h2 { margin:0; font:700 23px Georgia,serif; }
+#lpDialog label { margin:10px 0; }
+#lpDialog label span,.lpHint { color:var(--lp-muted); font-size:13px; }
+#lpDialog input { display:block; margin:3px 0 0; width:100%; min-width:0; min-height:44px; font-size:16px; }
+#lpDialog .lpError { color:#92344d; font-size:14px; margin:6px 0; }
+#lpDialog footer { justify-content:flex-end; flex-wrap:wrap; margin-top:10px; }
+@media(max-width:680px) {
+  .lpOverview { grid-template-columns:minmax(0,1fr); }
+  .lpActions input,.lpActions select { font-size:16px; }
+}

@@ -1,0 +1,74 @@
+#bench{--ink:#252036;--gold:#edc777;color:var(--ink);margin-bottom:55px}
+#bench header,.billBar,.accountants,.modePick,.jRow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#bench header,.billBar{flex-wrap:wrap}
+#bench h1{font:600 33px/1.12 Georgia;margin:5px 0 16px;letter-spacing:-1px}
+#bench small{font:600 11px -apple-system;letter-spacing:1.5px;color:#83592e}
+#bench button{font-size:13px;font-weight:550;padding:8px 12px}
+.modePick{background:#eae3dc;padding:4px;gap:0;border-radius:10px}
+.modePick button[aria-pressed=true]{background:#30273e;color:#fff1ce;box-shadow:0 2px 5px #30273e24}
+.deskInput{background:#29253b;color:#fff9ee;padding:20px 23px 16px;border-radius:16px;box-shadow:0 6px 16px #34233714}
+.deskInput label{font:19px Georgia;color:#fff1c6;margin:0 0 10px}
+#story{background:#fffdf8;color:#201e31;min-height:116px;height:122px;resize:vertical;font:16px/1.55 -apple-system;border:0;border-radius:7px}
+#bench .row{flex-wrap:wrap;gap:6px}
+.deskInput .row{margin-top:6px;font-size:12px;color:#eee6dd}
+#bench .compute{background:#f4cf83;color:#2c2136;border-radius:7px}
+#bench .compute:hover{background:#ffe7ad}
+#bench .deskInput button:not(.compute):hover{color:#f5cc7b;background:#443957}
+.accountants{margin:12px auto 0;max-width:820px;align-items:flex-end;justify-content:space-around}
+#bench .panda{width:29%;max-width:210px;background:none;padding:0;transition:transform .18s}
+#bench .panda:hover{transform:translateY(-4px)}
+#bench .panda svg{display:block;width:100%;height:auto;max-width:none}
+.deskSign{position:relative;display:grid;text-align:center;gap:7px;align-self:center;color:#703c55;font:italic 16px Georgia}
+#cloud{position:absolute;z-index:1;bottom:110%;left:50%;transform:translateX(-50%);background:white;padding:12px 18px;white-space:nowrap;border-radius:40px;box-shadow:0 4px 12px #23123822;color:#362840;font:19px "Bradley Hand",cursive}
+#cloud:after,#cloud:before{content:'';display:block;background:white;border-radius:50%;position:absolute;left:-6px;bottom:0;width:13px;height:13px;box-shadow:0 3px 4px #34233716}
+#cloud:after{left:-17px;bottom:-6px;width:7px;height:7px}
+.bill{position:relative;background:#fffefa;padding:22px clamp(14px,3vw,38px) 30px;box-shadow:0 8px 22px #36283710;border-top:4px solid #3a3046;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;user-select:text}
+.bill:after{content:'';position:absolute;bottom:-9px;left:0;width:100%;height:10px;background:linear-gradient(135deg,#fffefa 50%,transparent 51%) 0 0/16px 16px,linear-gradient(225deg,#fffefa 50%,transparent 51%) 0 0/16px 16px}
+.billBar b,.bill footer{font:12px ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}
+.bill footer{text-align:center;color:#795c48;margin:30px 0 5px}
+.billBar .group,.printButtons{flex-wrap:wrap}
+#bench .billBar button,#bench .printButtons button{background:#f5eddc;color:#5e4535}
+.reviewList{padding:12px 0}
+.reviewList summary{cursor:pointer;font-weight:600}
+#bench .reviewList button{display:grid;grid-template-columns:100px 1fr 106px;text-align:left;border-bottom:1px solid #eadfce;width:100%}
+.reviewList i{color:#8d4432;text-align:right}
+.slipPart{border-top:1px dashed #b7ab99;padding:22px 0 15px}
+.slipPart h2{font:600 21px Georgia;color:#312641;margin:0 0 18px}
+.slipPart h2 i{display:inline-grid;place-items:center;background:#f9e8bd;border-radius:50%;margin-right:10px;width:28px;height:28px;font:600 14px -apple-system}
+.slipPart p{white-space:pre-wrap;line-height:1.65}
+.caution,.proof{padding:13px 15px;border-left:3px solid #c9953a;background:#fff4d9;color:#70491b}
+.proof{background:#eef5ec;color:#285038;border-color:#577c55}
+.sheetScroll{overflow-x:auto}
+.bill table{width:100%;border-collapse:collapse;font-size:13px;text-align:left;line-height:1.6}
+.bill th,.bill td{padding:9px;white-space:pre-line;border-bottom:1px solid #ece5d9;vertical-align:top}
+.bill th{background:#f8f4ec;color:#50465b}
+.wideAnalysis{min-width:1110px}
+.wideAnalysis td:nth-child(2),.wideAnalysis td:last-child{width:18%}
+.wideAnalysis td:nth-child(7){min-width:162px}
+.bill .numeric td:not(:first-child),.bill .numeric th:not(:first-child),.tee td:nth-child(even),.tee th:nth-child(even){text-align:right;white-space:nowrap}
+.bill .numeric tr:last-child{font-weight:bold;border-bottom:3px double #4e4753}
+.journalLine{padding:12px 0;border-bottom:1px solid #eae2d6}
+.journalLine div{display:flex;justify-content:space-between;gap:14px}
+.journalLine .cr{padding-left:34px}
+.journalLine p{margin:4px 0;font-style:italic;color:#705d51}
+.ledgerGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,470px),1fr));gap:26px;margin-top:18px}
+.ledger{text-align:center;break-inside:avoid;min-width:0}
+.ledger h3{font:600 17px Georgia;text-align:center;padding-bottom:8px;margin:0;border-bottom:2px solid #292539}
+.tee th:nth-child(2),.tee td:nth-child(2){border-right:2px solid #292539}
+.tee th:nth-child(odd){width:30%}
+.tee th:nth-child(even){width:20%}
+.tee td,.tee th{padding:6px}
+#correction{width:min(660px,92vw);max-height:84vh;border:0;background:#fffaf0;color:#292539;border-radius:16px;padding:25px}
+#correction::backdrop{background:#231a358c}
+.jRow{margin:8px 0}
+.jRow select:first-child{width:86px}
+.jRow input{max-width:134px}
+#correctionStatus{color:#943c26}
+@media print{
+@page{margin:15mm}
+html,body,main,#page,#bench,#receiptHost,.bill,.ledgerGrid,.sheetScroll{display:block!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;width:auto!important;max-width:none!important;padding:0!important;margin:0!important;background:white!important;box-shadow:none!important;border:none!important}
+aside,#toast,#plumCover,.accountants,#bench header,.deskInput,.billBar,.reviewList,.bill footer,.bill:after,.slipPart:not(.ledgers),.printButtons,.ledgers p,#correction{display:none!important}
+.ledger{page-break-inside:avoid;margin:16pt 0 22pt}
+.ledger table{font:10pt/1.35 Helvetica}
+.ledger th,.ledger td{padding:4pt}
+}

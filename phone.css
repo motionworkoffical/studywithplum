@@ -1,0 +1,15 @@
+.hubLink{display:block;color:#663756;text-decoration:none;padding:10px 14px;font-weight:600}
+@media(max-width:900px){
+body main,body main:has(#studio){padding:55px 13px 72px}
+#plumLens{right:10px;top:8px;z-index:40}
+#page .paper.defs{padding:12px}
+#page .definitionCompose{grid-template-columns:85px minmax(0,1fr)}
+#page .topicEditor .nbHeader{flex-wrap:wrap}
+#page .topicEditor .nbHeader h2{font-size:22px}
+#page .topicEditor .nbIndex{max-height:30dvh;min-height:0}
+#page .nbTools{position:static}
+#page .lpFeatureRow{grid-template-columns:minmax(0,1fr)}
+#bench,#bench>*{min-width:0;max-width:100%;overflow-x:auto}
+#bench header{flex-wrap:wrap}
+#navigation .rail{overflow-y:auto}
+}

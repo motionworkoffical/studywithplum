@@ -1,0 +1,87 @@
+#plumCover{position:fixed;inset:0;background:#fff5df;z-index:5000;display:grid;place-items:center;width:100%;border-radius:0;outline:none}
+#plumCover[hidden]{display:none}
+#plumCover img{width:clamp(150px,22vw,245px)}
+#plumCover span{position:absolute;bottom:7vh;font:19px Georgia;color:#623955;letter-spacing:.5px}
+#brandrow{display:flex;align-items:center}
+#brandrow .brand{width:auto;overflow:visible}
+#fold{margin-left:auto;width:35px;padding:6px;text-align:center;font-size:17px}
+#quietStatus{font-size:12px;margin-top:5px}
+.narrow aside{width:66px}
+.narrow .rail{padding-inline:6px}
+.narrow #brandrow{flex-direction:column}
+.narrow #brandrow .brand{font-size:0;padding:2px;gap:0}
+.narrow #fold{margin:5px auto}
+.narrow .rail>button[data-go]{display:grid;place-items:center;font-size:0;padding:10px 0;gap:0;line-height:0}
+.narrow .rail>button svg{margin:0}
+.narrow .rail>button.primary:before{content:"+";font:22px/1 -apple-system}
+.narrow #recent,.narrow .rail>small,.narrow #device,.narrow #account span,.narrow #account strong,.narrow #today,.narrow #quietStatus,.narrow .timerhead{display:none}
+.narrow #account{margin:0;width:66px;justify-content:center}
+.narrow #timer{padding:3px;margin:8px 0}
+.narrow .timekeys button{font-size:0;padding:7px 0}
+.narrow .timekeys button:before{font-size:15px;content:"▶"}
+.narrow [data-time=paused]:before{content:"Ⅱ"!important}
+.narrow [data-time=short]:before{content:"☕"!important}
+.narrow [data-time=long]:before{content:"☾"!important}
+.narrow [data-time=ended]:before{content:"✓"!important}
+.narrow #elapsed{font-size:10px;text-align:center}
+.courseList{margin:32px 0}
+.courseList .paper{padding:22px}
+.courseList .group{gap:2px;margin:10px 0}
+.courseList .group button{padding:6px 8px;color:#94101b;font-size:13px}
+.courseList .entry{display:flex;justify-content:space-between;font-weight:550;padding:13px 6px;margin:0}
+#studio.classroom{position:static;background:none;border:none}
+#studio.classroom .bar{display:none}
+#studio.classroom .panel{max-height:none;padding:0;border:0;overflow:visible}
+#studio.classroom .panel #dialogue{margin:10px 0;background:radial-gradient(ellipse at 45% 20%,#2b594a,#11382e 90%);border:9px ridge #b78656;box-shadow:inset 0 2px 15px #041b1666,0 5px 10px #49331e1c;border-radius:4px;padding:20px 30px;color:#fffef2;height:clamp(225px,40vh,520px);max-height:none;overflow:auto;overflow-wrap:anywhere}
+#studio.classroom #dialogue summary{color:#c3d9c9;font-size:12px;margin-bottom:9px;cursor:pointer}
+#dialogue .lessonTurn{font:23px/1.42 "Bradley Hand","Chalkboard SE",cursive}
+#dialogue .lessonTurn b{font-weight:normal;color:#ffe697;display:block;margin-bottom:12px}
+#dialogue .lessonTurn p{white-space:pre-wrap}
+#studio #dialogue .lessonTurn button{font:13px -apple-system;color:#e7f7e7;margin:10px 0;background:#ffffff13}
+#studio.classroom .playing{margin:0 0 8px}
+#studio.classroom .panel .row{gap:5px}
+.defs textarea,.defs h3,#defList details{margin:20px 0 10px}
+.defText{white-space:pre-wrap;font-size:16px}
+.tabs{gap:0}.tabs button{padding-inline:11px}
+@media(max-width:1060px){.tabs button{padding-inline:7px;font-size:13px}#hubnav button{padding-inline:5px}}
+#studio.classroom .panel:has(#question) #dialogue{max-height:none;height:clamp(245px,46vh,580px)}
+#studio.classroom #dialogue .lessonTurn p{color:#fffef2;font:inherit;margin:0}
+.rail #brandrow{position:static;margin:0 0 12px;padding:0;min-height:48px;gap:6px}
+.rail #brandrow .brand{display:flex;align-items:center;margin:0;padding:0 4px;line-height:1.2}
+.rail #fold{flex:none;width:auto;padding:8px 12px;background:#713c85;color:white;font:600 13px/1.25 -apple-system,sans-serif;border-radius:9px}
+.rail #fold:hover{background:#59296e}
+body:not(.narrow) .rail #fold{background:transparent;color:#713c85;font:600 29px/36px -apple-system,sans-serif;padding:0;width:36px}
+.narrow .rail #brandrow .brand{padding:0}
+.narrow .rail #fold{width:100%;margin:0;padding:8px 0;font-size:12px}
+#page:has(#studio.classroom) h1{font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:6px 0}
+
+.rail #brandrow{margin-bottom:1px}
+#engineBadge{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin:2px 8px 11px;white-space:nowrap;line-height:1.25}
+#engineBadge #device{padding:0;border:0;font:500 10px -apple-system;color:#594455}
+#engineBadge #device:before{margin-right:4px;color:#48916b}
+#appleMake{font:500 10px/14px -apple-system;color:#756372;padding-left:11px}
+#engineBadge.local #device:before{color:#bb8946}
+#engineBadge.local #appleMake,.narrow #engineBadge{display:none}
+#timer #resumeSlip{width:100%;display:block;text-align:left;padding:7px 9px;font:12px -apple-system;color:#68325f;background:#f1e3ef;border-radius:7px;margin:7px 0 0}
+#resumeSlip span{margin-right:4px}
+#resumeSlip small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:2px 0 0;color:#685367;font:12px -apple-system;text-transform:none;letter-spacing:0}
+.narrow #resumeSlip :is(small,b){display:none}
+.narrow #timer #resumeSlip{text-align:center}
+#emptyBin{margin-left:auto;color:#a52338;border:1px solid #dfb9bb;border-radius:8px;padding:7px 13px}
+#emptyBin:disabled{opacity:.45}
+dialog.plumSheet{width:min(440px,92vw);padding:28px;background:#fffbf3;border:1px solid #e6d7c4;border-radius:21px;color:#422239;box-shadow:0 18px 80px #32152740}
+.plumSheet::backdrop{background:#29132360;backdrop-filter:blur(4px)}
+.plumSheet h2{font:600 29px Georgia;margin:8px 0 17px;color:#542649}
+.plumSheet small{font:600 11px -apple-system;letter-spacing:1.3px;color:#86624a}
+.plumSheet .slipLabel{display:block;margin:10px 0 5px;color:#632d59;font:600 14px -apple-system}
+.plumSheet :is(#slipText,#slipNext){display:block;background:repeating-linear-gradient(#fffdf7 0 29px,#efe4d5 29px 30px);font:18px/30px Georgia;padding:5px 12px;width:100%;height:clamp(74px,14vh,132px);min-height:72px;resize:vertical;border:1px solid #e0d2ba;border-radius:10px;outline-color:#8c5986;color:#352635}
+.plumSheet button{background:transparent;color:#642c59;padding:8px 12px;margin:0;border-radius:9px;font:500 14px -apple-system}
+.plumSheet .sheetClose{position:absolute;right:12px;top:10px;font-size:22px}
+.plumSheet #jumpSlip{background:#f2e6ee;margin-bottom:10px;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.plumSheet .linkHere{display:flex;align-items:center;gap:8px;overflow-wrap:anywhere;margin-top:10px;font-size:13px}
+.plumSheet #slipLink{width:auto;accent-color:#68315d}
+.sheetActions{display:flex;justify-content:flex-end;gap:6px;margin-top:20px}
+.plumSheet #clearSlip{margin-right:auto}
+.plumSheet .sheetSave{background:#622955;color:white;padding:10px 20px}
+.plumSheet #purgeBin{background:#a32239;color:white}
+.sheetError{color:#a32239;font-size:13px}

@@ -1,0 +1,16 @@
+#navigation .rail{overflow-y:auto}
+#navigation [data-go="hub"]{font-size:13px}
+body.narrow #navigation [data-go="hub"]{font-size:0}
+@media(max-width:900px){
+#bench .accountants{max-width:100%;display:flex;align-items:center}
+#bench .panda{width:25%;min-width:0}
+#bench .panda svg{max-width:100%}
+#bench .deskSign{flex:1;min-width:0}
+#bench .bill,#bench .deskInput{max-width:100%;padding:12px;overflow:auto}
+#bench .group,#bench .row,.sheetActions{flex-wrap:wrap}
+#bench textarea,.plumSheet textarea{font-size:16px}
+.plumSheet{max-height:86dvh;overflow:auto}
+#page .lpOverview{min-width:0}
+#page .lpFeatureRow>*{min-width:0}
+}
+@media print{aside,#edgeMenu,#shade,#plumLens,#bench header,.deskInput,.accountants,.printButtons,.billBar,.reviewList{display:none!important}body,main,#page,#bench,.bill{display:block!important;overflow:visible!important;height:auto!important;width:100%!important;padding:0!important}}

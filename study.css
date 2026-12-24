@@ -1,0 +1,25 @@
+#timer{margin:15px 3px 2px;background:#ffffff09;border:1px solid #f0d6a638;padding:12px;border-radius:13px}
+.timerhead{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#e0c79c}
+#elapsed{font:30px Georgia;font-variant-numeric:tabular-nums;color:#fff9e9;margin-top:4px}
+#today{font:12px -apple-system;color:#c0d3c8;margin:5px 0 11px}
+.timekeys{display:grid;gap:4px}
+.timekeys button{font-size:13px;text-align:center;padding:6px 2px;margin:0;background:#ffffff12}
+.timekeys button:first-child{background:#eddcb9;color:#17372d}
+.timekeys button:hover{background:#f8e8c4;color:#17372d}
+aside{padding-top:20px;overflow:auto;display:block}aside .brand{padding-bottom:17px}
+aside .primary{margin-bottom:10px}aside small{display:block;margin:16px 14px 6px}
+#recent{max-height:22vh}#device{margin-top:10px;padding-top:12px}
+.summary{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:22px}
+.summary h2{font-variant-numeric:tabular-nums;font-size:28px;margin:3px 0}
+.week{display:flex;align-items:flex-end;justify-content:space-between;flex:1;max-width:440px}
+.week button{font-size:12px;padding:5px;color:#657468}
+.week i{display:block;background:#abc1b2;border-radius:5px;margin:0 auto 7px;width:22px}
+.week button:last-child i{background:#a77d40}
+#date{width:155px;padding:8px}
+.log{font-size:13px;border-top:1px solid var(--line);padding:12px 0;margin-top:12px}
+.log span{white-space:nowrap;font-variant-numeric:tabular-nums}
+.log b{flex:1;font-weight:500}
+#language{width:auto;padding:7px 13px}
+#translateRow{margin:14px 0;font-size:14px}
+#timer{position:sticky;top:0;z-index:2;background:#1a4139}
+@media(max-height:740px){aside{padding-top:12px}aside button{padding:6px 11px}aside .brand{font-size:31px;padding-bottom:8px}#timer{margin-top:6px;padding:9px}#recent{max-height:12vh}}

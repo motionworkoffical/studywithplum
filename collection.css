@@ -1,0 +1,82 @@
+#list:has(.notebookTile) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(135px, 100%), 1fr));
+  gap: 18px 14px;
+  margin: 12px 0 24px;
+}
+#list .notebookTile {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+  padding: 3px 4px 4px;
+  border-radius: 12px;
+}
+.notebookCover {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 4px 13px 13px 4px;
+  border-left: 8px solid #ffffff38;
+  background: var(--cover);
+  color: #fff9ec;
+  box-shadow: 3px 4px 0 #ddd3c2, 5px 6px 0 #8b716951, inset 0 0 0 1px #ffffff36;
+  padding: clamp(9px, 2vw, 17px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+.notebookCover.shade-0 { --cover: #633d63; }
+.notebookCover.shade-1 { --cover: #365d5b; }
+.notebookCover.shade-2 { --cover: #864957; }
+.notebookCover.shade-3 { --cover: #4d5378; }
+.notebookCover.shade-4 { --cover: #765437; }
+.notebookSource {
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 5px;
+  background: #fff8ee;
+  color: #342637;
+  padding: 4px 6px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.notebookSource svg { width: 17px; height: 16px; flex: none; }
+#list .notebookCover h3 {
+  color: inherit;
+  font: 600 clamp(14px, 2.5vw, 19px)/1.21 Georgia, serif;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.notebookStar { align-self: flex-end; font-size: 13px; }
+.notebookMeta { color: #645961; font-size: 12px; }
+.bookmarkTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 14px;
+}
+.bookmarkTabs button { background: #f2e8ef; color: #513249; }
+.bookmarkTabs button[aria-pressed=true], .studyBookmark[aria-pressed=true] {
+  background: #623757;
+  color: white;
+}
+.bookmarkedItem details { margin: 12px 0; }
+.bookmarkedItem p { white-space: pre-wrap; margin: 9px 0; overflow-wrap: anywhere; }
+.photoEditor { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 12px 0; }
+.photoEditor > div:last-child { min-width: 0; flex: 1 1 190px; }
+.photoEditor label { margin-top: 0; }
+.photoEditor #photoFile { max-width: 100%; margin-bottom: 8px; }
+#photoStatus { display: block; font-size: 13px; margin-top: 4px; }
+#photoPreview, .profileAvatar { border-radius: 50%; object-fit: cover; }
+#photoPreview { display: grid; place-items: center; width: 76px; height: 76px; background: #f2e3ef; color: #633757; }
+#photoPreview img { width: 76px; height: 76px; }
+#account .profileAvatar { width: 100%; height: 100%; min-height: 0; }

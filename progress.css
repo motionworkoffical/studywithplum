@@ -1,0 +1,54 @@
+aside{display:flex;overflow:hidden;padding:0 0 9px}
+.rail{overflow:auto;flex:1;padding:16px 15px 12px}
+.rail>button{margin:1px 0;padding:7px 13px}
+.rail .primary{margin-bottom:9px;padding:11px}
+.rail .brand{padding-bottom:12px}
+#account{display:flex;gap:11px;align-items:center;margin:0 11px;width:calc(100% - 22px);padding:11px 10px 7px;border-top:1px solid #ffffff26;flex:none}
+#account b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;font:21px Georgia;background:#ead7ad;color:#19483b;flex:none}
+#account span{flex:1;overflow:hidden;text-overflow:ellipsis;color:#fff8e9}
+#account em{display:block;color:#bacdc2;font:12px -apple-system}
+#account strong{font-size:19px;font-weight:400}
+.insight h1,.banner h1,.banner p{overflow-wrap:anywhere}
+.insight h1{margin-bottom:22px}
+.insight .paper,.paper.inset{padding:24px}
+.insight .row select{width:auto;padding:8px 12px;background:#fffefa}
+.figures,.checkGrid,.pair{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));margin:18px 0}
+.figures>div{background:#efeee5;border-radius:13px;padding:16px;min-width:0}
+.figures>div:first-child{background:#19483e;color:#fff9eb}
+.figures>div:first-child small,.figures>div:first-child .muted{color:#dcd8ba}
+.figures h2{margin:6px 0;font-size:clamp(22px,2.35vw,32px)}
+.checkGrid{grid-template-columns:repeat(auto-fit,minmax(166px,1fr));gap:18px;margin-bottom:6px}
+.checkGrid>div{min-width:0}
+.scale,.dots,.legend,.stack,.rhythm{display:flex;gap:4px;margin:8px 0}
+.scale button{flex:1;border-radius:8px;background:#f1f1e9;padding:6px 0;font-weight:500}
+.scale button:hover,.rating button:hover{box-shadow:inset 0 0 0 1px #658678}
+.scale button[aria-pressed=true]{background:#22594b;color:white}
+.rating{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:22px;padding-top:17px;font-size:14px}
+.rating button{padding:7px 13px;margin-left:4px;font-size:13px;background:#f1f0e9}
+.rating button[aria-pressed=true]{background:#286153;color:white}
+.rating [data-score="1"][aria-pressed=true]{background:#a44d38}
+.rating [data-score="2"][aria-pressed=true]{background:#f0ce84;color:#553e0e}
+.dots{gap:2px;flex-wrap:wrap}
+.dots button{padding:0;width:10px;height:10px;border-radius:3px}
+.dots button:hover,.matrix button:hover{outline:2px solid #ac8046}
+.rhythm{height:90px;align-items:end;margin:18px 0 5px;gap:3px}
+.rhythm button{flex:1;padding:0;border-radius:5px;background:#5c907a;min-height:5px}
+.rhythm button:hover{background:#b28b52}
+.stack{height:12px;border-radius:9px;gap:0;overflow:hidden;background:#e4e6dc;margin-top:18px}
+.legend{gap:14px;flex-wrap:wrap;margin:12px 0 24px;font-size:13px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}
+.entry{display:block;width:100%;text-align:left;border-top:1px solid var(--line);border-radius:0;margin-top:10px;padding:14px 4px 6px;overflow-wrap:anywhere}
+#queue{max-height:390px;overflow:auto;margin-top:10px}
+.calendar{display:grid;grid-template-columns:32px 1fr;gap:6px;margin:24px 0 18px;font:11px -apple-system;color:#647568}
+.months,.matrix{display:grid;grid-template-columns:repeat(26,minmax(0,1fr));gap:4px}
+.matrix,.weekdays{display:grid;grid-template-rows:repeat(7,1fr);grid-auto-flow:column;gap:4px}
+.weekdays{align-items:center}
+.matrix button{padding:0;aspect-ratio:1;border-radius:4px;width:100%}
+.insight form label{display:block;margin:12px 0 18px;font-size:14px;min-width:0}
+.insight form label>*{display:block;margin-top:7px}
+.insight form .switch{display:flex;align-items:center;gap:10px}
+.insight .switch input{width:auto;margin:0;accent-color:#22594b}
+.insight .pair{margin:4px 0}
+.insight progress{display:block;width:100%;height:10px;accent-color:#286153;margin:10px 0}
+.target{margin:20px 0;background:#f5f2e7;padding:15px;border-radius:10px}
+@media(max-width:1000px){.insight .paper,.paper.inset{padding:16px}.matrix,.months{gap:2px}.checkGrid{gap:10px}.figures{gap:8px}.calendar{margin-top:14px}}
